@@ -1,0 +1,1003 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abul Kalam Azad | Junior Penetration Tester, Web &amp; Network VAPT</title>
+<meta name="description" content="eJPTv2, CRTA and MCRTA certified junior penetration tester specialising in web application and network VAPT, with full-scope engagements and CVSS v3.1 reporting.">
+<meta name="author" content="Abul Kalam Azad">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://abul-kalam-azad.pages.dev/">
+<meta name="theme-color" content="#0b0b0a">
+<meta name="color-scheme" content="dark">
+
+<!-- Open Graph / social -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Abul Kalam Azad">
+<meta property="og:title" content="Abul Kalam Azad | Junior Penetration Tester, Web &amp; Network VAPT">
+<meta property="og:description" content="eJPTv2, CRTA and MCRTA certified junior penetration tester. Full-scope VAPT engagements, CVSS v3.1 reporting, open-source security tooling, TryHackMe Top 2% global.">
+<meta property="og:url" content="https://abul-kalam-azad.pages.dev/">
+<meta property="og:image" content="https://abul-kalam-azad.pages.dev/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Abul Kalam Azad, Junior Penetration Tester, Web and Network VAPT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Abul Kalam Azad | Junior Penetration Tester">
+<meta name="twitter:description" content="eJPTv2 / CRTA / MCRTA certified. Web application and network VAPT, CVSS v3.1 reporting, open-source security tooling.">
+<meta name="twitter:image" content="https://abul-kalam-azad.pages.dev/assets/img/og.png">
+
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/favicon.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&amp;family=Chakra+Petch:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<!-- sync on purpose: decides before first paint whether the intro plays -->
+<script src="assets/js/loader.js"></script>
+
+<!-- No-JS fallback: reveal-on-scroll content must never stay hidden -->
+<noscript><style>
+  [data-reveal] { opacity: 1 !important; transform: none !important; }
+  .term-body [data-step] { opacity: 1 !important; }
+  .cursor { display: none !important; }
+  .field { display: none !important; }
+  .ccard-copy, .cform { display: none !important; }
+</style></noscript>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Abul Kalam Azad",
+  "jobTitle": "Junior Penetration Tester",
+  "description": "eJPTv2, CRTA and MCRTA certified junior penetration tester specialising in web application and network vulnerability assessment and penetration testing.",
+  "email": "mailto:abul.kalam.azad.cyber@gmail.com",
+  "url": "https://abul-kalam-azad.pages.dev/",
+  "address": { "@type": "PostalAddress", "addressLocality": "Bhubaneswar", "addressRegion": "Odisha", "addressCountry": "IN" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "KIIT, Bhubaneswar" },
+  "knowsAbout": ["Penetration Testing","Vulnerability Assessment","Web Application Security","Network Security","OWASP Top 10","Burp Suite","Metasploit","Red Teaming","CVSS v3.1","Python"],
+  "sameAs": [
+    "https://github.com/Abulkalam1524",
+    "https://www.linkedin.com/in/abul-kalam-azad-a7a41a260",
+    "https://tryhackme.com/p/G00dM4nGr1t",
+    "https://medium.com/@azad93204"
+  ]
+}
+</script>
+</head>
+<body>
+
+<!--
+  Intro: globe -> India -> zoom -> white flash. Drawn on canvas by loader.js.
+  Only shown when loader.js adds .is-loading to <html>, so with JS off it never
+  appears. Plays on every load; skipped under prefers-reduced-motion.
+-->
+<div class="loader" id="loader" aria-hidden="true">
+  <canvas class="loader-globe" id="loaderGlobe"></canvas>
+  <div class="loader-head mono">
+    <span>azad@sec <b>/</b> geolocate</span>
+    <button class="loader-skip" id="loaderSkip" type="button" tabindex="-1">skip &rsaquo;</button>
+  </div>
+  <div class="loader-log mono" id="loaderLog">
+    <p><span class="t">[0.000]</span>init <span class="a">azad@sec</span>, shell up</p>
+    <p><span class="t">[0.412]</span>resolving operator location</p>
+    <p><span class="t">[1.106]</span>fix <span class="a">20.2961 N  85.8245 E</span></p>
+    <p><span class="t">[1.730]</span>region bhubaneswar, odisha, <span class="a">IN</span></p>
+    <p><span class="t">[2.380]</span>certs <span class="a">eJPTv2 CRTA MCRTA ICCA CC</span></p>
+    <p><span class="t">[2.941]</span>access <span class="hot">granted</span></p>
+  </div>
+</div>
+<div class="loader-flash" id="loaderFlash" aria-hidden="true"></div>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="fx" aria-hidden="true"></div>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" id="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Abul Kalam Azad, home">
+      <span class="brand-mark" aria-hidden="true">AK</span>
+      <span class="brand-text mono"><span class="brand-name">azad</span><span class="brand-dim">@sec</span></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Primary">
+      <ul>
+        <li><a href="#about"><span class="nav-idx" aria-hidden="true">01</span>about</a></li>
+        <li><a href="#skills"><span class="nav-idx" aria-hidden="true">02</span>skills</a></li>
+        <li><a href="#certifications"><span class="nav-idx" aria-hidden="true">03</span>certs</a></li>
+        <li><a href="#projects"><span class="nav-idx" aria-hidden="true">04</span>projects</a></li>
+        <li><a href="#ctf"><span class="nav-idx" aria-hidden="true">05</span>ctf</a></li>
+        <li><a href="#writeups"><span class="nav-idx" aria-hidden="true">06</span>writeups</a></li>
+        <li><a href="#experience"><span class="nav-idx" aria-hidden="true">07</span>experience</a></li>
+        <li><a href="#contact"><span class="nav-idx" aria-hidden="true">09</span>contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="cmdk mono" id="cmdkBtn" type="button" aria-label="Open the jump-to menu">
+      <kbd id="cmdkKey">Ctrl</kbd><kbd>K</kbd>
+    </button>
+
+    <a class="btn btn-sm btn-outline header-cta" href="assets/files/Abul_Kalam_Azad_Resume.pdf" download>
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+      Résumé
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true">
+    <span class="grid"></span>
+    <span class="hero-coord hero-coord-l mono">20.2961 N / 85.8245 E</span>
+    <span class="hero-coord hero-coord-r mono">node: bbsr-in / uplink ok</span>
+  </div>
+  <div class="wrap hero-inner">
+
+    <p class="status mono" data-reveal>
+      <span class="status-tag">online</span>
+      <span>open to VAPT and pentest roles</span>
+    </p>
+
+    <h1 class="hero-name" data-reveal aria-label="Abul Kalam Azad">
+      <span class="glitch" data-text="ABUL KALAM">ABUL KALAM</span>
+      <span class="hero-l2"><span class="glitch" data-text="AZAD">AZAD</span><span class="hero-dot" aria-hidden="true">.</span></span>
+    </h1>
+
+    <p class="hero-role mono" data-reveal>
+      Junior Penetration Tester <span class="sep" aria-hidden="true">//</span> Web &amp; Network VAPT
+    </p>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="hero-lede" data-reveal>
+          Final-year B.Tech student at KIIT with eJPTv2, CRTA and MCRTA. I test web apps and
+          networks, score what I find with CVSS v3.1, write the report, then come back and
+          retest the fixes.
+        </p>
+        <div class="hero-cta" data-reveal>
+          <a class="btn btn-primary btn-bracket" href="#projects">view security work</a>
+          <a class="btn btn-outline btn-bracket" href="https://github.com/Abulkalam1524/vapt-lab-assessment" target="_blank" rel="noopener noreferrer">
+            full vapt report
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="term" data-reveal role="figure" aria-label="Profile summary">
+        <div class="term-bar">
+          <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="term-title mono">azad@sec: ~/profile</span>
+        </div>
+        <div class="term-body mono" id="term">
+          <p class="line"><span class="prompt" aria-hidden="true">$</span><span class="cmd" data-type="whoami">whoami</span><span class="cursor" aria-hidden="true"></span></p>
+          <p class="out" data-step>junior penetration tester / web app + network VAPT</p>
+          <p class="out" data-step>B.Tech Electronics &amp; Computer Science, KIIT Bhubaneswar · 2023-2027.</p>
+          <p class="line" data-step><span class="prompt" aria-hidden="true">$</span><span class="cmd">cat ./certifications</span></p>
+          <p class="out out-accent" data-step>eJPTv2 · CRTA · MCRTA · ICCA · ISC2 CC</p>
+        </div>
+      </div>
+    </div>
+
+    <dl class="stats" data-reveal>
+      <div class="stat"><dt>Validated findings</dt><dd><span class="num" data-count="19">19</span><span class="unit">full-scope VAPT</span></dd></div>
+      <div class="stat"><dt>TryHackMe</dt><dd><span class="num">Top 2%</span><span class="unit">global · AIR 12</span></dd></div>
+      <div class="stat"><dt>Certifications</dt><dd><span class="num" data-count="5">5</span><span class="unit">offensive &amp; cloud</span></dd></div>
+      <div class="stat"><dt>Security tools</dt><dd><span class="num" data-count="3">3</span><span class="unit">open source</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- Decorative marquee. aria-hidden: every item here is already listed in section 02
+     Skills, so announcing it again would only add noise for a screen reader. -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <ul class="ticker-set"><li>nmap</li><li>burp suite</li><li>metasploit</li><li>wireshark</li><li>nessus</li><li>scapy</li><li>nuclei</li><li>nikto</li><li>netcat</li><li>cvss v3.1</li><li>owasp wstg v4.2</li><li>ptes</li><li>nist sp 800-115</li><li>mitre att&amp;ck</li><li>cwe</li><li>kali linux</li><li>python</li><li>bash</li></ul>
+    <ul class="ticker-set"><li>nmap</li><li>burp suite</li><li>metasploit</li><li>wireshark</li><li>nessus</li><li>scapy</li><li>nuclei</li><li>nikto</li><li>netcat</li><li>cvss v3.1</li><li>owasp wstg v4.2</li><li>ptes</li><li>nist sp 800-115</li><li>mitre att&amp;ck</li><li>cwe</li><li>kali linux</li><li>python</li><li>bash</li></ul>
+  </div>
+</div>
+
+<!-- ═══════════ 01 ABOUT ═══════════ -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="sec-kicker mono">cat ~/about.txt</p>
+      <div class="sec-line">
+        <span class="sec-idx mono">01</span>
+        <h2 class="sec-title">About</h2>
+        <span class="sec-path mono">~/about</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-body" data-reveal>
+        <p>
+          I'm in my final year of B.Tech (Electronics &amp; Computer Science) at KIIT Bhubaneswar and
+          work as a junior penetration tester on <strong>web application and network VAPT</strong>.
+          I test against PTES and OWASP WSTG v4.2, score with CVSS v3.1, map to CWE, and write
+          reports a remediation team can work from.
+        </p>
+        <p>
+          My latest engagement was a grey-box assessment of four in-scope assets in a lab I built,
+          start to finish: <strong>19 validated findings</strong> (2 Critical, 7 High), a 97-page report
+          with business impact and a prioritised fix plan, and a full retest. The scanners flagged 18
+          issues. I confirmed 11, threw out 7 as non-actionable, and found 8 they missed, 5 of them High.
+        </p>
+        <p>
+          Outside that I write small offensive tools in Python, mentor 20 to 25 students in the college
+          cyber security society, and play on TryHackMe (Top 2% global) and Hack The Box. I'm looking
+          for a <strong>VAPT or penetration testing role</strong> where I keep doing hands-on testing
+          and writing up what I find.
+        </p>
+      </div>
+
+      <aside class="facts" data-reveal aria-label="Quick facts">
+        <ul class="fact-list mono">
+          <li><span class="k">location</span><span class="v">Bhubaneswar, Odisha, IN</span></li>
+          <li><span class="k">education</span><span class="v">B.Tech ECS · KIIT · 2023-2027</span></li>
+          <li><span class="k">focus</span><span class="v">Web App &amp; Network VAPT</span></li>
+          <li><span class="k">frameworks</span><span class="v">PTES · OWASP WSTG · NIST 800-115</span></li>
+          <li><span class="k">status</span><span class="v v-ok">Open to roles &amp; internships</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 02 SKILLS ═══════════ -->
+<section class="section section-alt" id="skills">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="sec-kicker mono">ls ~/toolkit</p>
+      <div class="sec-line">
+        <span class="sec-idx mono">02</span>
+        <h2 class="sec-title">Skills &amp; Tools</h2>
+        <span class="sec-path mono">~/skills</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <!-- Decorative physics field (assets/js/field.js). aria-hidden because the
+         chip grid below lists the same tools for screen readers and search. -->
+    <div class="field" id="field" aria-hidden="true">
+      <div class="field-bar mono">
+        <span>attack surface <b>/</b> 22 nodes</span>
+        <span id="fieldProbe">probe idle</span>
+      </div>
+      <canvas class="field-canvas" id="fieldCanvas"></canvas>
+      <div class="field-foot mono">
+        <ul class="field-key">
+          <li class="k-web">web</li>
+          <li class="k-net">network</li>
+          <li class="k-exp">exploitation</li>
+          <li class="k-scr">scripting</li>
+          <li class="k-cld">cloud</li>
+          <li class="k-std">standards</li>
+        </ul>
+        <p class="field-hint">grab a node and throw it, or sweep the cursor through the pile</p>
+      </div>
+    </div>
+
+    <div class="skill-grid">
+      <article class="card skill" data-reveal>
+        <h3 class="skill-title">Web &amp; Application Security</h3>
+        <ul class="chips">
+          <li>Burp Suite</li><li>Repeater</li><li>Intruder</li><li>Proxy</li>
+          <li>HTTP/S interception</li><li>OWASP Top 10</li><li>SQL Injection</li>
+          <li>XSS</li><li>IDOR</li><li>Authentication testing</li>
+        </ul>
+      </article>
+
+      <article class="card skill" data-reveal>
+        <h3 class="skill-title">Network Security</h3>
+        <ul class="chips">
+          <li>Nmap</li><li>Wireshark</li><li>Netcat</li><li>Port scanning</li>
+          <li>Service enumeration</li><li>Packet analysis</li><li>Network pentesting</li>
+        </ul>
+      </article>
+
+      <article class="card skill" data-reveal>
+        <h3 class="skill-title">Exploitation &amp; Assessment</h3>
+        <ul class="chips">
+          <li>Metasploit</li><li>Nessus</li><li>Nikto</li><li>Nuclei</li>
+          <li>Privilege escalation</li><li>Vulnerability assessment</li><li>MITM / ARP spoofing</li>
+        </ul>
+      </article>
+
+      <article class="card skill" data-reveal>
+        <h3 class="skill-title">Red Team &amp; Active Directory</h3>
+        <ul class="chips">
+          <li>MITRE ATT&amp;CK TTPs</li><li>Kerberos attacks (fully patched AD)</li><li>Lateral movement</li>
+          <li>Stealth pivoting</li><li>Adversary simulation</li><li>Internal / external recon</li>
+        </ul>
+      </article>
+
+      <article class="card skill" data-reveal>
+        <h3 class="skill-title">Scripting &amp; Tooling</h3>
+        <ul class="chips">
+          <li>Python</li><li>Scapy</li><li>Bash</li><li>Git / GitHub</li>
+          <li>Linux (Kali)</li><li>Tool development</li>
+        </ul>
+      </article>
+
+      <article class="card skill" data-reveal>
+        <h3 class="skill-title">Reporting &amp; Standards</h3>
+        <ul class="chips">
+          <li>VAPT reporting</li><li>CVSS v3.1</li><li>CWE mapping</li><li>OWASP WSTG v4.2</li>
+          <li>PTES</li><li>NIST SP 800-115</li><li>Remediation guidance</li>
+        </ul>
+      </article>
+
+      <article class="card skill" data-reveal>
+        <h3 class="skill-title">Cloud Security</h3>
+        <ul class="chips">
+          <li>AWS</li><li>Azure</li><li>GCP red team techniques</li><li>IAM &amp; RBAC</li>
+          <li>Compute &amp; storage security</li><li>Cloud asset recon</li><li>MITRE Cloud ATT&amp;CK</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 03 CERTIFICATIONS ═══════════ -->
+<section class="section" id="certifications">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="sec-kicker mono">gpg --verify certs/*</p>
+      <div class="sec-line">
+        <span class="sec-idx mono">03</span>
+        <h2 class="sec-title">Certifications</h2>
+        <span class="sec-path mono">~/certifications</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <!--
+      ══ ADDING VERIFICATION LINKS ══════════════════════════════════════════════
+      Replace a card's  <p class="cert-issuer">…</p>  with this footer block:
+
+        <div class="cert-foot">
+          <p class="cert-issuer mono">CyberWarFare Labs</p>
+          <a class="cert-verify" href="PASTE_URL_HERE" target="_blank" rel="noopener noreferrer">
+            Verify
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+          </a>
+        </div>
+
+      Where to find each URL:
+        CRTA / MCRTA  → labs.cyberwarfare.live  →  your credential page.
+                        Format: https://labs.cyberwarfare.live/credential/achievement/<ID>
+        eJPTv2 / ICCA → my.ine.com/certifications  →  open the cert, copy its share/verify link
+        ISC2 CC       → credly.com  →  your badge  →  "Share" → Public link
+                        Format: https://www.credly.com/badges/<uuid>/public_url
+        Azure RT      → Altered Security course-completion certificate (if it carries a verify URL)
+
+      Only add a link you have actually opened and confirmed loads and shows YOUR name.
+      A dead or wrong verify link is worse than no link at all.
+      ═══════════════════════════════════════════════════════════════════════════
+    -->
+    <div class="cert-grid">
+      <article class="card cert" data-reveal>
+        <div class="cert-top"><span class="cert-tag mono">offensive</span><span class="cert-date mono">Aug 2026</span></div>
+        <h3 class="cert-name">CRTA</h3>
+        <p class="cert-full">Certified Red Team Analyst</p>
+        <div class="cert-foot">
+          <p class="cert-issuer mono">CyberWarFare Labs</p>
+          <a class="cert-verify" href="https://labs.cyberwarfare.live/credential/achievement/6a7e1d9be8da8e3978e18ee2" target="_blank" rel="noopener noreferrer" aria-label="Verify CRTA credential">
+            Verify
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card cert" data-reveal>
+        <div class="cert-top"><span class="cert-tag mono">cloud · offensive</span><span class="cert-date mono">Aug 2026</span></div>
+        <h3 class="cert-name">MCRTA</h3>
+        <p class="cert-full">Certified Multi-Cloud Red Team Analyst</p>
+        <div class="cert-foot">
+          <p class="cert-issuer mono">CyberWarFare Labs</p>
+          <a class="cert-verify" href="https://labs.cyberwarfare.live/credential/achievement/6a7e4bc3e8da8e3978e1a70b" target="_blank" rel="noopener noreferrer" aria-label="Verify MCRTA credential">
+            Verify
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card cert" data-reveal>
+        <div class="cert-top"><span class="cert-tag mono">offensive</span><span class="cert-date mono">Feb 2026</span></div>
+        <h3 class="cert-name">eJPTv2</h3>
+        <p class="cert-full">Junior Penetration Tester</p>
+        <div class="cert-foot">
+          <p class="cert-issuer mono">INE Security</p>
+          <a class="cert-verify" href="https://certs.ine.com/101bf67d-cc45-4af1-8d32-f7b8a9ac867c" target="_blank" rel="noopener noreferrer" aria-label="Verify eJPT credential">
+            Verify
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card cert" data-reveal>
+        <div class="cert-top"><span class="cert-tag mono">cloud</span><span class="cert-date mono">Feb 2026</span></div>
+        <h3 class="cert-name">ICCA</h3>
+        <p class="cert-full">INE Certified Cloud Associate</p>
+        <div class="cert-foot">
+          <p class="cert-issuer mono">INE</p>
+          <a class="cert-verify" href="https://certs.ine.com/ca3f4500-b929-4881-b0d8-a90a1eb17d02" target="_blank" rel="noopener noreferrer" aria-label="Verify ICCA credential">
+            Verify
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card cert" data-reveal>
+        <div class="cert-top"><span class="cert-tag mono">foundational</span><span class="cert-date mono">Aug 2024</span></div>
+        <h3 class="cert-name">CC</h3>
+        <p class="cert-full">Certified in Cybersecurity</p>
+        <!-- No verify link yet: add the Credly public badge URL when available. -->
+        <div class="cert-foot">
+          <p class="cert-issuer mono">ISC2</p>
+        </div>
+      </article>
+
+      <article class="card cert" data-reveal>
+        <div class="cert-top"><span class="cert-tag mono">course</span><span class="cert-date mono">Aug 2026</span></div>
+        <h3 class="cert-name cert-name-sm">Azure Red Teaming</h3>
+        <p class="cert-full">Introduction to Azure Red Teaming (course completion)</p>
+        <div class="cert-foot">
+          <p class="cert-issuer mono">Altered Security</p>
+          <a class="cert-verify" href="https://badges.enterprisesecurity.io/verify?badgeMappingId=e9af6a3c-52d3-45db-8be4-94da01a31895" target="_blank" rel="noopener noreferrer" aria-label="Verify Azure Red Teaming badge">
+            Verify
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="paths card" data-reveal>
+      <h3 class="paths-title mono">TryHackMe learning paths completed</h3>
+      <ul class="chips chips-link">
+        <li><a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-JWHBHZ0D8L.png" target="_blank" rel="noopener noreferrer">Jr Penetration Tester<svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a></li>
+        <li><a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-4GUUOFZN07.png" target="_blank" rel="noopener noreferrer">Cyber Security 101<svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a></li>
+        <li><a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-B1MBUMGGUG.png" target="_blank" rel="noopener noreferrer">Web Fundamentals<svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a></li>
+        <li>Complete Beginner</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 04 PROJECTS ═══════════ -->
+<section class="section section-alt" id="projects">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="sec-kicker mono">ls -la ~/work</p>
+      <div class="sec-line">
+        <span class="sec-idx mono">04</span>
+        <h2 class="sec-title">Security Projects</h2>
+        <span class="sec-path mono">~/projects</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <!-- FEATURED ENGAGEMENT -->
+    <article class="card feature" data-reveal>
+      <div class="feature-head">
+        <div>
+          <p class="feature-kicker mono">featured engagement</p>
+          <h3 class="feature-title">Full-Scope VAPT: Web &amp; Network Assessment</h3>
+          <p class="feature-sub">Grey-box assessment of four in-scope assets in a self-built lab: two Windows hosts, two web applications.</p>
+        </div>
+        <a class="btn btn-outline btn-sm" href="https://github.com/Abulkalam1524/vapt-lab-assessment" target="_blank" rel="noopener noreferrer">
+          Repository
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+        </a>
+      </div>
+
+      <p class="scope-note mono"><span class="scope-badge">scope</span> Self-built isolated lab · authorised engagement · findings reproduced under defined rules of engagement.</p>
+
+      <ul class="sev-strip" aria-label="Findings by severity">
+        <li class="sev sev-crit"><span class="sev-n">2</span><span class="sev-l mono">Critical</span></li>
+        <li class="sev sev-high"><span class="sev-n">7</span><span class="sev-l mono">High</span></li>
+        <li class="sev sev-total"><span class="sev-n">19</span><span class="sev-l mono">Validated total</span></li>
+        <li class="sev sev-doc"><span class="sev-n">97</span><span class="sev-l mono">Page report</span></li>
+      </ul>
+
+      <ul class="bullets">
+        <li>Executed an end-to-end grey-box VAPT following <strong>PTES</strong> and <strong>OWASP WSTG v4.2</strong>, identifying 19 validated vulnerabilities, each scored with CVSS v3.1 and mapped to CWE.</li>
+        <li>Manually validated all 18 automated scanner findings, <strong>confirming 11 and rejecting 7</strong> as non-actionable or unconfirmed; identified 8 additional vulnerabilities, including 5 of the 7 High-severity issues, that <strong>no scanner reported</strong>.</li>
+        <li>Achieved <strong>SYSTEM-level compromise via MS17-010 (EternalBlue)</strong> and extracted the full local credential database, demonstrating real-world impact beyond scanner output.</li>
+        <li>Delivered a 97-page report with executive summary, business impact analysis and a prioritised remediation roadmap; <strong>retested all 19 findings</strong>: 6 resolved, 4 partially resolved, 9 unresolved.</li>
+      </ul>
+
+      <ul class="chips chips-tag">
+        <li>PTES</li><li>OWASP WSTG v4.2</li><li>CVSS v3.1</li><li>CWE</li>
+        <li>Burp Suite</li><li>Nessus</li><li>Metasploit</li><li>Nmap</li><li>Windows</li>
+      </ul>
+    </article>
+
+    <!-- FEATURED PROJECT -->
+    <article class="card feature" data-reveal>
+      <div class="feature-head">
+        <div>
+          <p class="feature-kicker mono">featured project · b.tech major project</p>
+          <h3 class="feature-title">ProofScan: A Web Scanner That Proves Its Findings</h3>
+          <p class="feature-sub">Detects SQL injection and XSS, then runs an active test on every candidate. Only what it can prove reaches the report.</p>
+        </div>
+        <div class="feature-actions">
+          <a class="btn btn-primary btn-sm" href="https://proofscan.pages.dev" target="_blank" rel="noopener noreferrer">
+            Live demo
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+          </a>
+          <a class="btn btn-outline btn-sm" href="https://github.com/Abulkalam1524/proofscan" target="_blank" rel="noopener noreferrer">
+            Repository
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <p class="scope-note mono"><span class="scope-badge">scope</span> Deliberately vulnerable targets (DVWA and a self-built lab app) on my own machine · the live demo only replays saved scans.</p>
+
+      <ul class="sev-strip" aria-label="Benchmark against OWASP ZAP on DVWA">
+        <li class="sev sev-doc"><span class="sev-n">0.50</span><span class="sev-l mono">Precision, unverified</span></li>
+        <li class="sev sev-total"><span class="sev-n">1.00</span><span class="sev-l mono">Precision, verified</span></li>
+        <li class="sev sev-doc"><span class="sev-n">0.86</span><span class="sev-l mono">OWASP ZAP precision</span></li>
+        <li class="sev sev-total"><span class="sev-n">4/4</span><span class="sev-l mono">Runs identical</span></li>
+      </ul>
+
+      <ul class="bullets">
+        <li>Built a two-stage scanner in Python: stage 1 flags anything suspicious, stage 2 proves it with <strong>true/false and time-based SQL tests</strong> and <strong>script execution in headless Chromium</strong>.</li>
+        <li>Benchmarked against <strong>OWASP ZAP on DVWA</strong>: verification raised precision from 0.50 to 1.00 with no loss of recall (ZAP 0.86), with identical results across 4 independent runs.</li>
+        <li>Rejected a reflected XSS that ZAP rated <strong>High risk</strong>: the page's Content-Security-Policy stopped the script, which only running it in a real browser could show.</li>
+        <li>Added a <strong>verify mode</strong> that proves or rejects OWASP ZAP's own findings: on DVWA it kept all 6 real ones and removed ZAP's false alarm, taking ZAP's precision from 0.86 to 1.00 in 78 requests.</li>
+        <li>Every finding is saved with its evidence (requests, timings, browser screenshots), scored with CVSS v3.1 and CWE, and exported as a PDF report; 194 automated tests.</li>
+      </ul>
+
+      <ul class="chips chips-tag">
+        <li>Python</li><li>Playwright</li><li>Flask</li><li>SQLite</li><li>Docker</li>
+        <li>OWASP ZAP</li><li>CVSS v3.1</li><li>CWE</li>
+      </ul>
+    </article>
+
+    <!-- TOOLS -->
+    <h3 class="sub-head mono" data-reveal>// open-source tooling</h3>
+
+    <div class="proj-grid">
+      <article class="card proj" data-reveal>
+        <div class="proj-head">
+          <svg class="proj-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <h4 class="proj-title">ARP Spoofer</h4>
+        </div>
+        <p class="proj-sub mono">Python MITM tool · Scapy</p>
+        <ul class="bullets">
+          <li>ARP cache-poisoning tool performing a man-in-the-middle attack between a target host and gateway by forging Layer-2 Ethernet/ARP frames with Scapy.</li>
+          <li>Resolves MAC addresses once to prevent ARP cache flapping and automatically restores original ARP tables on exit for clean, non-disruptive teardown.</li>
+          <li>Tested in an isolated VMware lab (Kali attacker, Windows 10 target); documented detection and defences: Dynamic ARP Inspection, static ARP entries, arpwatch.</li>
+        </ul>
+        <ul class="chips chips-tag"><li>Python</li><li>Scapy</li><li>Layer 2</li><li>MITM</li></ul>
+        <a class="proj-link mono" href="https://github.com/Abulkalam1524/arp-spoofer" target="_blank" rel="noopener noreferrer">
+          github.com/Abulkalam1524/arp-spoofer
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+        </a>
+      </article>
+
+      <article class="card proj" data-reveal>
+        <div class="proj-head">
+          <svg class="proj-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <h4 class="proj-title">Network Scanner</h4>
+        </div>
+        <p class="proj-sub mono">ARP-based host discovery · Python, Scapy</p>
+        <ul class="bullets">
+          <li>Lightweight ARP-based scanner that discovers live hosts across a /24 subnet and maps their IP and MAC addresses using Scapy <code>srp()</code>, with no external scanners.</li>
+        </ul>
+        <ul class="chips chips-tag"><li>Python</li><li>Scapy</li><li>Recon</li></ul>
+        <a class="proj-link mono" href="https://github.com/Abulkalam1524/network-scanner" target="_blank" rel="noopener noreferrer">
+          github.com/Abulkalam1524/network-scanner
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+        </a>
+      </article>
+
+      <article class="card proj" data-reveal>
+        <div class="proj-head">
+          <svg class="proj-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M8 10h8"/></svg>
+          <h4 class="proj-title">MAC Address Changer</h4>
+        </div>
+        <p class="proj-sub mono">Linux network utility · Python</p>
+        <ul class="bullets">
+          <li>Linux MAC-spoofing tool that changes and verifies a network interface's MAC address, including root-privilege checks and post-change validation.</li>
+        </ul>
+        <ul class="chips chips-tag"><li>Python</li><li>Linux</li><li>Networking</li></ul>
+        <a class="proj-link mono" href="https://github.com/Abulkalam1524/mac-address-changer" target="_blank" rel="noopener noreferrer">
+          github.com/Abulkalam1524/mac-address-changer
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 05 CTF ═══════════ -->
+<section class="section" id="ctf">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="sec-kicker mono">history | grep ctf</p>
+      <div class="sec-line">
+        <span class="sec-idx mono">05</span>
+        <h2 class="sec-title">CTF &amp; Hands-on Labs</h2>
+        <span class="sec-path mono">~/ctf</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <div class="ctf-grid">
+      <article class="card ctf ctf-primary" data-reveal>
+        <div class="ctf-head">
+          <h3 class="ctf-title">TryHackMe</h3>
+          <span class="badge badge-accent mono">Top 2% global</span>
+        </div>
+        <p class="ctf-rank"><span class="num">AIR 12</span><span class="unit mono">All India Rank · October 2024 Wall of Fame</span></p>
+        <p class="ctf-desc">Penetration testing, web exploitation, privilege escalation and network security rooms. Completed the Jr Penetration Tester, Cyber Security 101 and Complete Beginner paths.</p>
+        <a class="proj-link mono" href="https://tryhackme.com/p/G00dM4nGr1t" target="_blank" rel="noopener noreferrer">
+          tryhackme.com/p/G00dM4nGr1t
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+        </a>
+      </article>
+
+      <article class="card ctf" data-reveal>
+        <div class="ctf-head">
+          <h3 class="ctf-title">D3 Fest 2025 CTF</h3>
+          <span class="badge badge-gold mono">3rd place</span>
+        </div>
+        <p class="ctf-meta mono">IIIT Bhubaneswar · November 2025</p>
+        <p class="ctf-desc">Competed as <strong>Team 7h3_UnKnw0n</strong>, placing third in the capture-the-flag competition.</p>
+      </article>
+
+      <article class="card ctf" data-reveal>
+        <div class="ctf-head">
+          <h3 class="ctf-title">Hack The Box</h3>
+        </div>
+        <p class="ctf-desc">Ongoing hands-on machine and challenge practice, plus collaborative vulnerability research and guided lab sessions run for the KIIT cyber security society.</p>
+      </article>
+
+      <article class="card ctf" data-reveal>
+        <div class="ctf-head">
+          <h3 class="ctf-title">Competition circuit</h3>
+        </div>
+        <p class="ctf-desc">Competed in the following CTF events:</p>
+        <ul class="chips"><li>BSides</li><li>DEADFACE</li><li>Pentathon</li><li>H7CTF</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 06 WRITEUPS ═══════════ -->
+<section class="section section-alt" id="writeups">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="sec-kicker mono">tail -f writeups.log</p>
+      <div class="sec-line">
+        <span class="sec-idx mono">06</span>
+        <h2 class="sec-title">Security Write-ups</h2>
+        <span class="sec-path mono">~/writeups</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <div class="wu-grid">
+      <article class="card wu wu-feature" data-reveal>
+        <div class="wu-top">
+          <p class="wu-meta mono"><span class="wu-plat">Hack The Box</span><span class="wu-dot" aria-hidden="true">·</span><span>Linux · Easy-Medium · retired machine</span></p>
+          <span class="wu-new mono"><time datetime="2026-10-17">17 Oct 2026</time> / latest</span>
+        </div>
+        <h3 class="wu-title wu-title-lg">
+          <a href="https://medium.com/@azad93204/reactor-hackthebox-when-a-website-with-nothing-to-click-still-gets-you-root-af22600edfd2" target="_blank" rel="noopener noreferrer">
+            Reactor: When a Website With Nothing to Click Still Gets You Root
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+          </a>
+        </h3>
+        <p class="wu-desc">
+          A Next.js dashboard with no login, no forms and no links. With no attack surface in the app, the
+          framework underneath became the way in: a React Flight deserialization bug for code execution,
+          MD5 hashes in SQLite and a reused password for SSH, then a Node.js debugger left running as root.
+          Ends with a defender's section and a networking gotcha that stalls tools for no obvious reason.
+        </p>
+        <ol class="killchain mono" aria-label="Attack path">
+          <li><span class="kc-k">recon</span>nmap: 22 ssh, 3000 next.js</li>
+          <li><span class="kc-k">foothold</span>React Flight deserialization to RCE</li>
+          <li><span class="kc-k">loot</span>MD5 hashes in SQLite</li>
+          <li><span class="kc-k">lateral</span>password reuse, SSH as engineer</li>
+          <li class="kc-root"><span class="kc-k">root</span>node --inspect running as root</li>
+        </ol>
+        <ul class="chips chips-tag"><li>Next.js</li><li>React Server Components</li><li>Deserialization</li><li>Hash cracking</li><li>Privilege escalation</li></ul>
+      </article>
+
+      <article class="card wu" data-reveal>
+        <p class="wu-meta mono"><span class="wu-plat">TryHackMe</span><span class="wu-dot" aria-hidden="true">·</span><span>Penetration testing write-up</span></p>
+        <h3 class="wu-title">
+          <a href="https://medium.com/@azad93204/tryhackme-mr-robot-walkthrough-87c62e7575ad" target="_blank" rel="noopener noreferrer">
+            Mr. Robot: Walkthrough
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+          </a>
+        </h3>
+        <p class="wu-desc">Walkthrough of the Mr. Robot room: enumeration, web exploitation and privilege escalation, written up step by step.</p>
+        <ul class="chips chips-tag"><li>Enumeration</li><li>Web exploitation</li><li>Privilege escalation</li></ul>
+      </article>
+
+      <article class="card wu wu-more" data-reveal>
+        <p class="wu-meta mono"><span class="wu-plat">Medium</span></p>
+        <h3 class="wu-title">
+          <a href="https://medium.com/@azad93204" target="_blank" rel="noopener noreferrer">
+            All published write-ups
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg>
+          </a>
+        </h3>
+        <p class="wu-desc">Every write-up I've published, plus methodology notes.</p>
+        <p class="wu-note mono">// more on medium</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 07 EXPERIENCE ═══════════ -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="sec-kicker mono">cat /var/log/career</p>
+      <div class="sec-line">
+        <span class="sec-idx mono">07</span>
+        <h2 class="sec-title">Experience &amp; Education</h2>
+        <span class="sec-path mono">~/experience</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <ol class="timeline">
+      <li class="tl-item" data-reveal>
+        <div class="tl-marker" aria-hidden="true"></div>
+        <div class="tl-body card">
+          <div class="tl-head">
+            <h3 class="tl-role"><span class="tl-idx mono" aria-hidden="true">01</span>Cyber Security Mentor</h3>
+            <span class="tl-date mono">Aug 2024 - Present</span>
+          </div>
+          <p class="tl-org">IoT Lab (Cyber Security Society), KIIT</p>
+          <ul class="bullets">
+            <li>Mentor and train 20-25 students in the college cyber security society, delivering hands-on sessions on network security, penetration testing and CTF techniques.</li>
+            <li>Design and host OSINT-based CTF challenges for lab events, building challenges across recon, research and web exploitation.</li>
+            <li>Lead collaborative vulnerability research and guided practice labs on TryHackMe and Hack The Box.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl-item" data-reveal>
+        <div class="tl-marker" aria-hidden="true"></div>
+        <div class="tl-body card">
+          <div class="tl-head">
+            <h3 class="tl-role"><span class="tl-idx mono" aria-hidden="true">02</span>Cybersecurity Intern</h3>
+            <span class="tl-date mono">Nov 2024 - Dec 2024</span>
+          </div>
+          <p class="tl-org">The Red Users</p>
+          <ul class="bullets">
+            <li>Conducted network penetration testing across assigned targets to identify vulnerabilities and assess overall security posture.</li>
+            <li>Used Burp Suite to intercept, analyse and modify HTTP/S requests, surfacing injection and authentication flaws in web applications.</li>
+            <li>Documented findings with actionable remediation recommendations in structured security reports.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl-item" data-reveal>
+        <div class="tl-marker tl-marker-edu" aria-hidden="true"></div>
+        <div class="tl-body card">
+          <div class="tl-head">
+            <h3 class="tl-role"><span class="tl-idx mono" aria-hidden="true">03</span>B.Tech, Electronics &amp; Computer Science Engineering</h3>
+            <span class="tl-date mono">Jul 2023 - Jul 2027</span>
+          </div>
+          <p class="tl-org">KIIT, Bhubaneswar</p>
+          <p class="tl-course"><span class="mono tl-course-k">Relevant coursework</span> Computer Networks · Operating Systems · Network Security · Cybersecurity Fundamentals · Cryptography</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ═══════════ 08 ACHIEVEMENTS ═══════════ -->
+<section class="section section-alt" id="achievements">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="sec-kicker mono">grep -r &quot;rank&quot; ~/</p>
+      <div class="sec-line">
+        <span class="sec-idx mono">08</span>
+        <h2 class="sec-title">Achievements &amp; Recognition</h2>
+        <span class="sec-path mono">~/achievements</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <article class="card ach-feature" data-reveal>
+      <div class="ach-feature-top">
+        <span class="badge badge-gov mono">National level · Government of India</span>
+        <span class="ach-date mono">July 2026</span>
+      </div>
+      <h3 class="ach-feature-title">OS Bug Bounty Challenge 2026 / C-DAC, MeitY</h3>
+      <p class="ach-feature-org mono">C-DAC Kolkata · Ministry of Electronics &amp; Information Technology</p>
+      <p class="ach-feature-desc">
+        A 36-hour security assessment of BOSS OS covering static and dynamic analysis, fuzzing,
+        reverse engineering, proof-of-concept development and CVSS-scored vulnerability reporting
+        under a defined Rules of Engagement.
+      </p>
+      <ul class="chips chips-tag">
+        <li>Static analysis</li><li>Dynamic analysis</li><li>Fuzzing</li>
+        <li>Reverse engineering</li><li>PoC development</li><li>CVSS reporting</li>
+      </ul>
+    </article>
+
+    <div class="ach-grid">
+      <article class="card ach" data-reveal>
+        <span class="ach-rank mono">3rd place</span>
+        <h3 class="ach-title">Capture The Flag, D3 Fest 2025</h3>
+        <p class="ach-meta mono">IIIT Bhubaneswar · November 2025 · Team 7h3_UnKnw0n</p>
+      </article>
+
+      <article class="card ach" data-reveal>
+        <span class="ach-rank mono">Top 2% global</span>
+        <h3 class="ach-title">TryHackMe, All India Rank 12</h3>
+        <p class="ach-meta mono">October 2024 Wall of Fame · pentesting, web exploitation, privilege escalation, network security</p>
+      </article>
+
+      <article class="card ach" data-reveal>
+        <span class="ach-rank mono">Competitor</span>
+        <h3 class="ach-title">CTF competition circuit</h3>
+        <p class="ach-meta mono">BSides · DEADFACE · Pentathon · H7CTF</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 09 CONTACT ═══════════ -->
+<section class="section section-contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="sec-kicker mono">nc -lvnp 443</p>
+      <div class="sec-line">
+        <span class="sec-idx mono">09</span>
+        <h2 class="sec-title sec-title-xl"><span class="dc-part">Let's</span> <span class="dc-part sec-hl">connect</span></h2>
+        <span class="sec-path mono">~/contact</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <p class="contact-lede" data-reveal>
+      I'm open to VAPT and penetration testing roles, internship or full-time. If you want the full
+      97-page report or a walkthrough of how I ran the engagement, send a message.
+    </p>
+
+    <div class="contact-grid">
+      <div class="contact-side" data-reveal>
+        <div class="card ccard">
+          <span class="ccard-ico" aria-hidden="true"><svg viewBox="0 0 24 24" class="ico"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <span class="ccard-body">
+            <span class="ccard-k">email</span>
+            <a class="ccard-v" href="mailto:abul.kalam.azad.cyber@gmail.com">abul.kalam.azad.cyber@gmail.com</a>
+          </span>
+          <button class="ccard-copy" type="button" data-copy="abul.kalam.azad.cyber@gmail.com" aria-label="Copy email address">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico i-copy"><path d="M9 9h11v11H9z"/><path d="M15 9V4H4v11h5"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico i-check"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+          </button>
+        </div>
+
+        <div class="card ccard">
+          <span class="ccard-ico" aria-hidden="true"><svg viewBox="0 0 24 24" class="ico"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <span class="ccard-body">
+            <span class="ccard-k">based in</span>
+            <span class="ccard-v">Bhubaneswar, Odisha, IN</span>
+          </span>
+          <span class="ccard-badge">open to work</span>
+        </div>
+
+        <a class="card ccard" href="assets/files/Abul_Kalam_Azad_Resume.pdf" download>
+          <span class="ccard-ico" aria-hidden="true"><svg viewBox="0 0 24 24" class="ico"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg></span>
+          <span class="ccard-body">
+            <span class="ccard-k">résumé</span>
+            <span class="ccard-v">Download PDF</span>
+          </span>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="ico ccard-go"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+        </a>
+
+        <ul class="clinks">
+          <li><a class="card clink" href="https://www.linkedin.com/in/abul-kalam-azad-a7a41a260" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="link-ico" fill="currentColor" stroke="none"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.76-1.95 4.02 0 4.76 2.5 4.76 5.76V21h-4v-5.5c0-1.31-.02-3-1.9-3-1.9 0-2.19 1.42-2.19 2.9V21H9z"/></svg>
+            LinkedIn <svg viewBox="0 0 24 24" aria-hidden="true" class="ico link-arrow"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a></li>
+          <li><a class="card clink" href="https://github.com/Abulkalam1524" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="link-ico" fill="currentColor" stroke="none"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.5 9.5 0 0 1 12 6.8c.85 0 1.71.12 2.51.34 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            GitHub <svg viewBox="0 0 24 24" aria-hidden="true" class="ico link-arrow"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a></li>
+          <li><a class="card clink" href="https://tryhackme.com/p/G00dM4nGr1t" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="link-ico"><path d="M12 3 4 6.5v5c0 4.5 3.4 8.4 8 9.5 4.6-1.1 8-5 8-9.5v-5z"/></svg>
+            TryHackMe <svg viewBox="0 0 24 24" aria-hidden="true" class="ico link-arrow"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a></li>
+          <li><a class="card clink" href="https://medium.com/@azad93204" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="link-ico"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg>
+            Medium <svg viewBox="0 0 24 24" aria-hidden="true" class="ico link-arrow"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a></li>
+        </ul>
+      </div>
+
+      <!-- Composes an email in the visitor's own mail app. Nothing is POSTed anywhere:
+           the site has no backend and the CSP sets form-action 'none'. -->
+      <form class="term cform" id="cform" data-reveal data-to="abul.kalam.azad.cyber@gmail.com" novalidate aria-labelledby="cformTitle">
+        <div class="term-bar">
+          <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="term-title mono">azad@sec: ~/contact / new message</span>
+        </div>
+        <div class="cform-body">
+          <div class="cform-head">
+            <h3 class="cform-title" id="cformTitle">Drop a line</h3>
+            <p class="cform-sub mono">replies from <b>abul.kalam.azad.cyber@gmail.com</b></p>
+          </div>
+
+          <div class="cf-field">
+            <label class="cf-label" for="cfName"><span aria-hidden="true">--</span>name</label>
+            <input class="cf-input" id="cfName" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="jane doe" data-flag="--name">
+          </div>
+          <div class="cf-field">
+            <label class="cf-label" for="cfMail"><span aria-hidden="true">--</span>email</label>
+            <input class="cf-input" id="cfMail" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="jane@company.com" data-flag="--email">
+          </div>
+          <div class="cf-field">
+            <div class="cf-row">
+              <label class="cf-label" for="cfMsg"><span aria-hidden="true">--</span>message</label>
+              <span class="cf-count" id="cfCount" aria-hidden="true">0/1500</span>
+            </div>
+            <textarea class="cf-input cf-area" id="cfMsg" name="message" rows="6" required maxlength="1500" placeholder="role, scope and timeline, or what you want to see from the VAPT report" data-flag="--message"></textarea>
+          </div>
+
+          <div class="cf-foot">
+            <button class="btn btn-primary btn-bracket" type="submit">send message</button>
+            <p class="cf-note mono">nothing is sent from this page. it opens your own mail app with the message filled in.</p>
+          </div>
+          <div class="cf-log" id="cfLog" aria-live="polite"></div>
+        </div>
+      </form>
+    </div>
+
+    <p class="sr-only" id="contactLive" aria-live="polite"></p>
+  </div>
+</section>
+
+</main>
+
+<!-- Jump-to palette. Options are built by main.js; `hidden` with JS off. -->
+<div class="pal" id="pal" hidden>
+  <div class="pal-scrim" id="palScrim"></div>
+  <div class="pal-box" role="dialog" aria-modal="true" aria-labelledby="palTitle">
+    <h2 class="sr-only" id="palTitle">Jump to a section</h2>
+    <div class="pal-in">
+      <span class="pal-prompt mono" aria-hidden="true">$</span>
+      <input class="pal-input mono" id="palInput" type="text" role="combobox"
+             autocomplete="off" autocorrect="off" spellcheck="false"
+             placeholder="jump to…" aria-controls="palList" aria-expanded="true"
+             aria-autocomplete="list">
+      <kbd class="pal-esc mono" aria-hidden="true">esc</kbd>
+    </div>
+    <ul class="pal-list mono" id="palList" role="listbox" aria-label="Destinations"></ul>
+    <p class="pal-empty mono" id="palEmpty" hidden>no match. try vapt, certs or github</p>
+    <p class="pal-foot mono" aria-hidden="true">
+      <span><kbd>↑</kbd><kbd>↓</kbd> move</span>
+      <span><kbd>↵</kbd> open</span>
+      <span><kbd>esc</kbd> close</span>
+    </p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="mono footer-l"><span class="footer-prompt" aria-hidden="true">$</span> exit / Abul Kalam Azad &copy; <span data-year>2026</span></p>
+    <p class="mono footer-r">Built from scratch &middot; no framework &middot; <a href="https://github.com/Abulkalam1524" target="_blank" rel="noopener noreferrer">source</a></p>
+    <p class="mono footer-hint">press <kbd>/</kbd> to jump anywhere</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/field.js" defer></script>
+</body>
+</html>
